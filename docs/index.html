@@ -3,8 +3,8 @@
 <script type="module">
 const CLIENT='4b36da28-4b4f-4ff2-afd8-f38e64b01d41', TENANT='afb58802-ff7a-4bb1-ab21-367ff2ecfc8b';
 const REDIRECT='https://shaynegeo.github.io/Firecon-V8/';
-const BASE=`https://login.microsoftonline.com/${TENANT}/oauth2/v2.0`;
-const SCOPES='https://graph.microsoft.com/User.Read https://graph.microsoft.com/Files.Read';
+const CLIENT='b9edd14d-24c9-41e1-bf91-b64afa4e8699', TENANT='afb58802-ff7a-4bb1-ab21-367ff2ecfc8b';
+const REDIRECT='https://marbleworld.github.io/FIRECON/';
 const $=id=>document.getElementById(id); let token=null,expires=0,items=[];
 function log(s){$('log').textContent+='\n'+s;}
 function error(e){log('FAIL: '+(e?.message||'Unknown error'));}
